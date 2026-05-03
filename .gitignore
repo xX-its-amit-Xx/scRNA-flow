@@ -1,0 +1,95 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+*.egg
+MANIFEST
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb_meta
+
+# pyenv / poetry
+.python-version
+poetry.lock
+
+# pytest / coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+coverage.xml
+*.cover
+.hypothesis/
+
+# mypy / ruff
+.mypy_cache/
+.ruff_cache/
+.dmypy.json
+dmypy.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Single-cell / data artifacts (large — never commit)
+data/
+*.h5
+*.h5ad
+*.loom
+*.mtx
+*.mtx.gz
+*.tsv.gz
+*.barcodes.tsv
+*.features.tsv
+*.genes.tsv
+filtered_gene_bc_matrices/
+raw_gene_bc_matrices/
+filtered_feature_bc_matrix/
+pbmc3k*/
+*.tar.gz
+
+# Pipeline outputs
+outputs/
+results/
+figures/
+*.png
+*.pdf
+*.svg
+
+# Allow project documentation images (override for docs if needed)
+!docs/**/*.png
+
+# Logs
+*.log
+logs/

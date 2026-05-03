@@ -1,0 +1,74 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "scrna-flow"
+version = "0.1.0"
+description = "A modular single-cell RNA-seq analysis pipeline built on Scanpy."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [
+    { name = "scRNA-Flow contributors" }
+]
+keywords = [
+    "single-cell",
+    "scRNA-seq",
+    "bioinformatics",
+    "scanpy",
+    "transcriptomics"
+]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Operating System :: OS Independent",
+    "Topic :: Scientific/Engineering :: Bio-Informatics",
+    "License :: OSI Approved :: MIT License",
+]
+dependencies = [
+    "scanpy>=1.10.0",
+    "anndata>=0.10.0",
+    "numpy>=1.23",
+    "pandas>=2.0",
+    "scipy>=1.10",
+    "umap-learn>=0.5.3",
+    "leidenalg>=0.10",
+    "igraph>=0.11",
+    "matplotlib>=3.7",
+    "seaborn>=0.13",
+    "h5py>=3.9",
+    "tqdm>=4.65",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.4",
+    "pytest-cov>=4.1",
+]
+notebook = [
+    "jupyter>=1.0",
+    "ipykernel>=6.25",
+]
+
+[project.scripts]
+scrna-flow = "scrna_flow.cli:main"
+
+[project.urls]
+Repository = "https://github.com/your-username/scRNA-Flow"
+Issues = "https://github.com/your-username/scRNA-Flow/issues"
+
+[tool.setuptools.packages.find]
+include = ["scrna_flow*"]
+exclude = ["tests*", "scripts*", "outputs*", "data*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+addopts = "-ra -q"
+filterwarnings = [
+    "ignore::DeprecationWarning",
+    "ignore::PendingDeprecationWarning",
+]
